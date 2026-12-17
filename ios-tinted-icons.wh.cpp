@@ -3,8 +3,8 @@
 // @name            iOS-style Tinted Icons
 // @description     Recolor desktop, taskbar and Explorer icons into one palette, like the iOS 18 "Tinted" home screen
 // @version         0.1
-// @author          incration
-// @github          https://github.com/incration
+// @author          gesteral
+// @github          https://github.com/gesteral
 // @include         explorer.exe
 // @architecture    x86-64
 // @compilerOptions -lgdi32 -luser32 -ldwmapi -lshell32 -lole32 -luuid -ladvapi32
