@@ -19,7 +19,7 @@ the taskbar and in File Explorer are recolored into one palette, while their
 shape, shading and transparency stay intact. Nothing on disk is changed –
 disable the mod and everything is back.
 
-![Examples](https://i.imgur.com/W1EbxLy.png)
+![Examples](https://raw.githubusercontent.com/gesteral/ios-tinted-icons/main/examples.jpg)
 
 ## Settings
 
